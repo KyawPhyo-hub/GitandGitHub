@@ -14,3 +14,38 @@
     background:var(--bg);
     color:var(--text);
     }
+
+    .container{
+        max-width:780px;
+        margin:40px auto;
+        padding:20px;
+        }
+        
+        
+        h1{margin-top:0}
+        
+        
+        .card{
+        background:var(--card);
+        border-radius:10px;
+        padding:16px;
+        margin:18px 0;
+        box-shadow:0 6px 18px rgba(15,23,42,0.06);
+        }
+        
+        
+        button{
+        background:var(--accent);
+        color:white;
+        border:0;
+        padding:8px 12px;
+        border-radius:6px;
+        cursor:pointer;
+        font-weight:600;
+        }
+        
+        
+        button:active{transform:translateY(1px)}
+        
+        
+        footer{margin-top:28px; text-align:center; color:#374151}
